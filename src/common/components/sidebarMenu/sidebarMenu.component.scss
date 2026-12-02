@@ -1,0 +1,153 @@
+.sidebar-drawer {
+  background: #fff;
+  border-left: 1px solid #edf0f5;
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 25px 20px 20px;
+}
+
+.sidebar-logo {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  background: linear-gradient(135deg, #244cff, #6482ff);
+  border-radius: 14px;
+}
+
+.sidebar-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+
+  strong {
+    color: #202b42;
+    font-size: 15px;
+    font-weight: 800;
+  }
+
+  span {
+    color: #8c96a8;
+    font-size: 11px;
+  }
+}
+
+.sidebar-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 8px 14px 18px;
+  padding: 13px;
+  border-radius: 13px;
+  background: #f5f7fc;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+
+  strong {
+    overflow: hidden;
+    color: #29364e;
+    font-size: 12px;
+    font-weight: 700;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  span {
+    color: #8994a8;
+    font-size: 10px;
+  }
+}
+
+.sidebar-separator {
+  margin: 0 16px;
+  background: #edf0f5;
+}
+
+.sidebar-menu {
+  height: calc(100% - 245px);
+}
+
+.sidebar-item {
+  min-height: 49px;
+  margin: 5px 12px;
+  padding: 0 13px;
+  color: #788397;
+  border-radius: 11px;
+  transition: all 0.2s ease;
+
+  .q-item__section--avatar {
+    min-width: 39px;
+  }
+
+  .q-item__label {
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  &:hover {
+    color: #244cff;
+    background: #f4f6ff;
+  }
+}
+
+.sidebar-item-active {
+  color: #244cff !important;
+  background: #edf1ff !important;
+  font-weight: 700;
+
+  .q-icon {
+    color: #244cff;
+  }
+
+  .q-item__label {
+    color: #244cff;
+    font-weight: 800;
+  }
+}
+
+.sidebar-footer {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 12px;
+  border-top: 1px solid #edf0f5;
+  background: #fff;
+}
+
+.logout-item {
+  min-height: 46px;
+  border-radius: 10px;
+
+  .q-item__section--avatar {
+    min-width: 39px;
+  }
+
+  .q-item__label {
+    font-size: 12px;
+  }
+
+  &:hover {
+    background: #fff1f1;
+  }
+}
+
+@media (max-width: 620px) {
+  .sidebar-header {
+    padding-top: 20px;
+  }
+
+  .sidebar-menu {
+    height: calc(100% - 230px);
+  }
+}

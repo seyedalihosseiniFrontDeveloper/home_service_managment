@@ -1,0 +1,9 @@
+{
+  "account": {
+    "wellcome": "wellcome",
+    "loginTitle": "Login to the account",
+    "username": "username",
+    "password": "password",
+    "enter": "Login"
+  }
+}
